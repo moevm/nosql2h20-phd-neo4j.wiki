@@ -1,21 +1,21 @@
-Use case
+# Use case
 
-Страницы:
+## Страницы:
 
-Вход
+### Вход
 ![](https://github.com/moevm/nosql2h20-phd-neo4j/blob/Drozd/Use%20Case/Вход.png)
 Переходы:
 1.Таблица успеваемости.
 2.Регистрация
 
-Регистрация
+### Регистрация
 ![](https://github.com/moevm/nosql2h20-phd-neo4j/blob/Drozd/Use%20Case/Регистрация.png)
 
 Переходы:
 1.Вход[Добавлена новая учетная запись]
 2.Вход
 
-Таблица успеваемости
+### Таблица успеваемости
 ![](https://github.com/moevm/nosql2h20-phd-neo4j/blob/Drozd/Use%20Case/Таблица_.png)
 
 Переходы:
@@ -25,7 +25,7 @@ Use case
 4.Статистика
 5.Вход
 
-Файлы
+### Файлы
 ![](https://github.com/moevm/nosql2h20-phd-neo4j/blob/Drozd/Use%20Case/Файлы.png)
 
 Переходы:
@@ -34,7 +34,7 @@ Use case
 3.Статистика
 4.Вход
 
-Статистика
+### Статистика
 ![](https://github.com/moevm/nosql2h20-phd-neo4j/blob/Drozd/Use%20Case/Статистика.png)
 
 Переходы:
