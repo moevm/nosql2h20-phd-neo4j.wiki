@@ -230,3 +230,10 @@ db.person.insert_many([{
 	'works' : works,
 }])
 ```
+Поиск пользователя по логину и паролю
+```python
+db.person.find({
+    login : "input_login",
+    password : "input_password"
+})
+```
