@@ -166,9 +166,26 @@ SQL реализация данной БД занимает больше пам�
 
 ![](https://github.com/moevm/nosql2h20-phd-neo4j/blob/igor/data_model/data_model_mongo.png)
 
-#### Удельный объем информации. Оценка удельного объема информации, хранимой в модели Sql
+#### Удельный объем информации. Оценка удельного объема информации, хранимой в модели MongoDB
 
+|    Тип данных    |     Размер      |
+| :--------------: | :-------------: |
+|     Integer      |     4 байта     |
+|      String      | 4 байта/символ  |
+|    Object_id     |     12 байт     |
+| Array[Object_id] | 12 байт/элемент |
 
+Размер Student: Student_size = 4 + 4\*name_length + 4\*surname_length + 4\*patronymic_length + 4 + 4 + 4\*email_length + 4\*login_length + 4\*password_length + 12\*array_length = 12 + 4\*(name_length + surname_length + patronymic_length + email_length + login_length + password_length + 3\*array_length)
+
+Размер Works: Works_size = 4 + 4 + 4 + 4\*link_length + 4 = 16 + 4\*link_length
+
+Общий объем БД:
+
+Student_size\*N_S + Works_size\*N_W
+
+N_S  - количество аспирантов
+
+N_W - количество всех работ
 
 Модель состоит из 2 коллекций:
 
