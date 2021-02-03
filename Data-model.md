@@ -241,6 +241,7 @@ db.person.find({
 Поиск работы
 ```python
 db.work.find({
-   
+   student: "id",
+   id: "work_id"
 })
 ```
