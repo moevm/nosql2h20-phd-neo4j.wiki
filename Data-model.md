@@ -237,3 +237,10 @@ db.person.find({
     password : "input_password"
 })
 ```
+
+Поиск работы
+```python
+db.work.find({
+   
+})
+```
